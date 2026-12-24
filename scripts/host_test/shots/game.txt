@@ -1,0 +1,15 @@
+  frame     79  10_Game_Start
+  frame     81  13_Muzzle
+  frame    208  12_Enemy_Shot
+  frame    277  13_Asteroid_Hit
+  frame    386  11_Game
+  frame    403  16_Shield_Low
+  frame   2670  11_Game_Later
+  frame   8697  14_Health
+game: score 802, 115 enemies shot, 0 health taken, up to 80 fps
+  frame  15758  15_Health_Taken
+  frame  16436  17_Ship_Lost
+  frame  16469  18_Scores
+  frame  16494  18_Scores_Flash
+  frame  16566  19_Scores_Cleared
+game: done, frame 16570

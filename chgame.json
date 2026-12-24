@@ -1,0 +1,15 @@
+{
+  "id": "obs",
+  "title": "O.B.S.",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "One Button Shooter. Your steering is broken, but firing the laser turns the ship round. Avoid the asteroids, shoot the enemies and the bosses, and fly home.",
+  "genre": "Shooter",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "A / B / D-PAD", "action": "Fire, and turn the ship the other way"},
+    {"control": "A / B", "action": "On the title and in the story: carry on"},
+    {"control": "UP / DOWN", "action": "On the title: music, effects, both or none"},
+    {"control": "START", "action": "Skip the splash; on the high scores, hold 1 s to clear them (hold 3 s: back to the game menu)"}
+  ]
+}

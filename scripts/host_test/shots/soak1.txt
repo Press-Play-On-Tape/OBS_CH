@@ -1,0 +1,4 @@
+soak, aimed: 34 games, average score 64, 1081 frames
+soak, random: 34 games, average score 28, 681 frames
+soak: best 149, 0 bosses beaten, up to 60 fps
+soak1: done, frame 65857

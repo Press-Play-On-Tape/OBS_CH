@@ -1,0 +1,26 @@
+  boss 0: state 6 after 1 frames
+  boss 0: state 7 after 108 frames
+  boss 0: state 8 after 109 frames
+  frame    236  21_Boss_Enters_Green
+  boss 0: state 9 after 165 frames
+  frame    266  24_Bullets_Meet
+  frame    293  23_Boss_Hit_Green
+  frame    319  22_Boss_Green
+  frame    473  23_Boss_Body_Hit
+  boss 0: state 10 after 1254 frames
+  frame   1358  25_Boss_Explodes_Green
+  boss 1: state 6 after 1 frames
+  boss 1: state 7 after 159 frames
+  frame   1930  20_Warning
+  boss 1: state 8 after 315 frames
+  frame   2074  21_Boss_Enters_Blue
+  boss 1: state 9 after 371 frames
+  frame   2157  22_Boss_Blue
+  frame   2274  23_Boss_Hit_Blue
+  boss 1: state 10 after 2706 frames
+  frame   4442  25_Boss_Explodes_Blue
+  boss 2: state 6 after 1 frames
+  boss 2: state 7 after 241 frames
+  boss 2: state 8 after 449 frames
+  boss 2: state 9 after 505 frames
+boss: done, frame 5676
